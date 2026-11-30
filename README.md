@@ -14,11 +14,11 @@ x install vcluster
 
 ## Code insight
 
-Total: **152,737** lines of code across **998** files in the top 5 languages.
+Total: **153,040** lines of code across **999** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 118,317 | 10,924 | 18,704 | 827 |
+| Go | 118,620 | 10,958 | 18,733 | 828 |
 | Yaml | 26,034 | 954 | 1,683 | 146 |
 | Json | 6,772 | 0 | 0 | 2 |
 | Pan | 811 | 0 | 38 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.38.0` (2026-11-17)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,416 · **Forks**: 638 · **Open issues**: 791 · **Contributors**: 180
+- **Stars**: 11,415 · **Forks**: 638 · **Open issues**: 791 · **Contributors**: 180
 
 ## Totals (cumulative)
 
-- **Releases**: 755 · **Merged PRs**: 2971 · **Open PRs**: 84 · **Closed issues**: 659 · **Open issues**: 132 · **Commits**: 4551
+- **Releases**: 755 · **Merged PRs**: 2971 · **Open PRs**: 86 · **Closed issues**: 659 · **Open issues**: 132 · **Commits**: 4552
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 14 | 14 | 1 | 8 | 0 |
-| last60d | 2026-09-30 | 47 | 37 | 30 | 4 | 23 | 0 |
-| 90d | 2026-08-31 | 66 | 49 | 39 | 6 | 23 | 0 |
-| last180d | 2026-06-02 | 100 | 165 | 57 | 13 | 33 | 0 |
-| 360d | 2025-12-04 | 100 | 627 | 72 | 36 | 45 | 0 |
-| last720d | 2024-12-09 | 100 | 1446 | 80 | 117 | 68 | 1091 |
+| 30d | 2026-10-31 | 9 | 14 | 16 | 1 | 8 | 20 |
+| last60d | 2026-10-01 | 47 | 37 | 32 | 4 | 23 | 50 |
+| 90d | 2026-09-01 | 65 | 49 | 41 | 6 | 23 | 77 |
+| last180d | 2026-06-03 | 100 | 162 | 59 | 13 | 33 | 177 |
+| 360d | 2025-12-05 | 100 | 626 | 74 | 36 | 45 | 464 |
+| last720d | 2024-12-10 | 100 | 1446 | 82 | 117 | 68 | 1091 |
 
 ## Release assets
 
@@ -119,4 +119,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:13:02Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:03:12Z._
