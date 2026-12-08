@@ -14,25 +14,15 @@ x install vcluster
 
 ## Code insight
 
-Total: **155,682** lines of code across **1019** files in the top 5 languages.
+Total: **155,797** lines of code across **1020** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 121,351 | 11,231 | 19,049 | 846 |
-| Yaml | 25,798 | 976 | 1,690 | 148 |
-| Json | 6,811 | 0 | 0 | 2 |
+| Go | 121,418 | 11,236 | 19,056 | 846 |
+| Yaml | 25,838 | 977 | 1,693 | 149 |
+| Json | 6,819 | 0 | 0 | 2 |
 | Pan | 811 | 0 | 38 | 9 |
 | Sh | 656 | 91 | 155 | 14 |
-
-## OpenSSF Scorecard
-
-Overall score: **6.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.37.9-rc.1` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,428 · **Forks**: 644 · **Open issues**: 793 · **Contributors**: 183
+- **Stars**: 11,428 · **Forks**: 646 · **Open issues**: 793 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 760 · **Merged PRs**: 2975 · **Open PRs**: 90 · **Closed issues**: 660 · **Open issues**: 133 · **Commits**: 4564
+- **Releases**: 760 · **Merged PRs**: 2975 · **Open PRs**: 92 · **Closed issues**: 660 · **Open issues**: 133 · **Commits**: 4565
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 10 | 14 | 19 | 1 | 10 | 29 |
-| last60d | 2026-10-07 | 48 | 41 | 33 | 5 | 23 | 53 |
-| 90d | 2026-09-07 | 65 | 52 | 43 | 6 | 24 | 79 |
-| last180d | 2026-06-09 | 100 | 158 | 60 | 14 | 34 | 176 |
-| 360d | 2025-12-11 | 100 | 624 | 77 | 36 | 46 | 467 |
-| last720d | 2024-12-16 | 100 | 1442 | 83 | 117 | 69 | 1100 |
+| 30d | 2026-11-08 | 10 | 14 | 21 | 1 | 10 | 30 |
+| last60d | 2026-10-09 | 47 | 39 | 35 | 3 | 23 | 54 |
+| 90d | 2026-09-09 | 60 | 49 | 44 | 6 | 24 | 80 |
+| last180d | 2026-06-11 | 100 | 151 | 61 | 14 | 34 | 177 |
+| 360d | 2025-12-13 | 100 | 620 | 79 | 36 | 46 | 468 |
+| last720d | 2024-12-18 | 100 | 1427 | 85 | 117 | 69 | 1099 |
 
 ## Release assets
 
@@ -119,4 +109,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:43:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:06:54Z._
