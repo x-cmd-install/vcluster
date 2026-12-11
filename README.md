@@ -32,28 +32,28 @@ Total: **158,088** lines of code across **1024** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.37.9-rc.1` (2026-12-01)
+- **Latest**: `v0.37.9-rc.2` (2026-12-01)
 - **Last commit**: 2026-12-10
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,439 · **Forks**: 647 · **Open issues**: 793 · **Contributors**: 183
+- **Stars**: 11,439 · **Forks**: 648 · **Open issues**: 793 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 760 · **Merged PRs**: 2982 · **Open PRs**: 93 · **Closed issues**: 660 · **Open issues**: 133 · **Commits**: 4580
+- **Releases**: 763 · **Merged PRs**: 2983 · **Open PRs**: 91 · **Closed issues**: 661 · **Open issues**: 132 · **Commits**: 4580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 8 | 21 | 20 | 1 | 10 | 43 |
-| last60d | 2026-10-11 | 47 | 46 | 35 | 2 | 20 | 69 |
-| 90d | 2026-09-11 | 59 | 56 | 45 | 6 | 24 | 95 |
-| last180d | 2026-06-13 | 100 | 149 | 62 | 14 | 34 | 192 |
-| 360d | 2025-12-15 | 100 | 616 | 80 | 36 | 46 | 483 |
-| last720d | 2024-12-20 | 100 | 1430 | 86 | 116 | 69 | 1105 |
+| 30d | 2026-11-11 | 10 | 19 | 16 | 2 | 9 | 43 |
+| last60d | 2026-10-12 | 50 | 47 | 33 | 3 | 19 | 69 |
+| 90d | 2026-09-12 | 62 | 57 | 39 | 7 | 23 | 95 |
+| last180d | 2026-06-14 | 100 | 148 | 60 | 15 | 33 | 192 |
+| 360d | 2025-12-16 | 100 | 608 | 78 | 37 | 45 | 483 |
+| last720d | 2024-12-21 | 100 | 1431 | 84 | 117 | 68 | 1104 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:41:16Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:28:54Z._
