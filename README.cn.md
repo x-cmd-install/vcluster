@@ -38,22 +38,22 @@ x install vcluster
 
 ## 流行度
 
-- **Star**: 11,440 · **Fork**: 648 · **开放 issue**: 793 · **贡献者**: 183
+- **Star**: 11,441 · **Fork**: 650 · **开放 issue**: 793 · **贡献者**: 183
 
 ## 累计统计
 
-- **发布数**: 764 · **已合并 PR**: 2983 · **开放 PR**: 93 · **已关闭 issue**: 661 · **开放 issue**: 132 · **提交数**: 4581
+- **发布数**: 764 · **已合并 PR**: 2983 · **开放 PR**: 95 · **已关闭 issue**: 661 · **开放 issue**: 132 · **提交数**: 4581
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 11 | 18 | 15 | 1 | 6 | 44 |
-| last60d | 2026-10-13 | 51 | 47 | 34 | 3 | 19 | 70 |
-| 90d | 2026-09-13 | 63 | 57 | 41 | 7 | 23 | 96 |
-| last180d | 2026-06-15 | 100 | 145 | 62 | 15 | 33 | 193 |
-| 360d | 2025-12-17 | 100 | 607 | 80 | 37 | 45 | 484 |
-| last720d | 2024-12-22 | 100 | 1431 | 86 | 117 | 68 | 1105 |
+| 30d | 2026-11-13 | 11 | 18 | 16 | 1 | 6 | 35 |
+| last60d | 2026-10-14 | 51 | 47 | 36 | 3 | 19 | 64 |
+| 90d | 2026-09-14 | 63 | 57 | 43 | 7 | 23 | 92 |
+| last180d | 2026-06-16 | 100 | 141 | 64 | 15 | 33 | 188 |
+| 360d | 2025-12-18 | 100 | 601 | 82 | 37 | 45 | 475 |
+| last720d | 2024-12-23 | 100 | 1431 | 88 | 117 | 68 | 1105 |
 
 ## Release 资产
 
@@ -100,6 +100,15 @@ x install vcluster
 | [vcluster-windows-amd64.exe](https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe) | 101.1 MiB | `native/win/x64` |
 | [vcluster-windows-amd64.exe.sbom](https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe.sbom) | 379.3 KiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/vcluster) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.38.0` | ✅ latest |
+| Nix unstable | `0.38.0` | ✅ latest |
+
 ## 改进这些数据
 
 vcluster 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vcluster` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +118,4 @@ vcluster 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:12:57Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:20:38Z._
