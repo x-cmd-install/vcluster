@@ -1,28 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: vcluster
-  visiblename: vcluster
-  version: 0.24.1
-  origversion: null
-  status: outdated
-  summary: Create fully functional virtual Kubernetes clusters
-  maintainers:
-    - berryphillips@gmail.com
-    - peter.romfeld.hk@gmail.com
-    - github@une-pause-cafe.fr
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: vcluster
-  visiblename: vcluster
-  version: 0.29.1
-  origversion: null
-  status: outdated
-  summary: Create fully functional virtual Kubernetes clusters
-  maintainers:
-    - peter.romfeld.hk@gmail.com
-    - github@une-pause-cafe.fr
-  licenses:
-    - Apache-2.0
 - repo: aur
   srcname: vcluster
   binname: vcluster
@@ -100,6 +75,31 @@
     - github@une-pause-cafe.fr
   licenses:
     - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: vcluster
+  visiblename: vcluster
+  version: 0.24.1
+  origversion: null
+  status: outdated
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - berryphillips@gmail.com
+    - peter.romfeld.hk@gmail.com
+    - github@une-pause-cafe.fr
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: vcluster
+  visiblename: vcluster
+  version: 0.29.1
+  origversion: null
+  status: outdated
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - peter.romfeld.hk@gmail.com
+    - github@une-pause-cafe.fr
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: vcluster
   visiblename: vcluster
@@ -112,12 +112,24 @@
     - jan.roehrich@loft.sh
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: vcluster
   visiblename: vcluster
   version: 0.35.1
   origversion: null
   status: outdated
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - github@une-pause-cafe.fr
+    - jan.roehrich@loft.sh
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: vcluster
+  visiblename: vcluster
+  version: 0.38.0
+  origversion: null
+  status: newest
   summary: Create fully functional virtual Kubernetes clusters
   maintainers:
     - github@une-pause-cafe.fr
