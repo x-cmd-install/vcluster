@@ -14,13 +14,13 @@ x install vcluster
 
 ## Code insight
 
-Total: **158,249** lines of code across **1025** files in the top 5 languages.
+Total: **158,824** lines of code across **1025** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 123,866 | 11,439 | 19,278 | 851 |
-| Yaml | 25,838 | 977 | 1,693 | 149 |
-| Json | 6,823 | 0 | 0 | 2 |
+| Go | 124,434 | 11,490 | 19,341 | 851 |
+| Yaml | 25,840 | 978 | 1,693 | 149 |
+| Json | 6,828 | 0 | 0 | 2 |
 | Pan | 811 | 0 | 38 | 9 |
 | Sh | 656 | 91 | 155 | 14 |
 
@@ -32,28 +32,28 @@ Total: **158,249** lines of code across **1025** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.39.0-alpha.1` (2026-12-01)
-- **Last commit**: 2026-12-11
+- **Latest**: `v0.37.9-rc.3` (2026-12-01)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,441 · **Forks**: 650 · **Open issues**: 793 · **Contributors**: 183
+- **Stars**: 11,446 · **Forks**: 650 · **Open issues**: 794 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 764 · **Merged PRs**: 2983 · **Open PRs**: 95 · **Closed issues**: 661 · **Open issues**: 132 · **Commits**: 4581
+- **Releases**: 770 · **Merged PRs**: 2990 · **Open PRs**: 91 · **Closed issues**: 662 · **Open issues**: 132 · **Commits**: 4588
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 11 | 18 | 16 | 1 | 6 | 35 |
-| last60d | 2026-10-14 | 51 | 47 | 36 | 3 | 19 | 64 |
-| 90d | 2026-09-14 | 63 | 57 | 43 | 7 | 23 | 92 |
-| last180d | 2026-06-16 | 100 | 141 | 64 | 15 | 33 | 188 |
-| 360d | 2025-12-18 | 100 | 601 | 82 | 37 | 45 | 475 |
-| last720d | 2024-12-23 | 100 | 1431 | 88 | 117 | 68 | 1105 |
+| 30d | 2026-11-15 | 16 | 25 | 12 | 1 | 7 | 42 |
+| last60d | 2026-10-16 | 55 | 53 | 31 | 3 | 20 | 71 |
+| 90d | 2026-09-16 | 66 | 61 | 39 | 6 | 24 | 99 |
+| last180d | 2026-06-18 | 100 | 147 | 59 | 16 | 32 | 195 |
+| 360d | 2025-12-20 | 100 | 607 | 78 | 37 | 45 | 482 |
+| last720d | 2024-12-25 | 100 | 1438 | 84 | 118 | 68 | 1112 |
 
 ## Release assets
 
@@ -100,15 +100,6 @@ Total: **158,249** lines of code across **1025** files in the top 5 languages.
 | [vcluster-windows-amd64.exe](https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe) | 101.1 MiB | `native/win/x64` |
 | [vcluster-windows-amd64.exe.sbom](https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe.sbom) | 379.3 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/vcluster). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.38.0` | ✅ latest |
-| Nix unstable | `0.38.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vcluster` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +109,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:20:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:42:36Z._
