@@ -14,13 +14,13 @@ x install vcluster
 
 ## Code insight
 
-Total: **159,391** lines of code across **1030** files in the top 5 languages.
+Total: **163,689** lines of code across **1045** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 124,988 | 11,558 | 19,426 | 855 |
-| Yaml | 25,853 | 978 | 1,694 | 150 |
-| Json | 6,828 | 0 | 0 | 2 |
+| Go | 129,247 | 12,262 | 19,978 | 868 |
+| Yaml | 25,887 | 988 | 1,696 | 152 |
+| Json | 6,833 | 0 | 0 | 2 |
 | Pan | 811 | 0 | 38 | 9 |
 | Sh | 656 | 91 | 155 | 14 |
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.37.9` (2026-12-16)
-- **Last commit**: 2026-12-18
+- **Latest**: `v0.37.10-rc.1` (2026-12-16)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,465 · **Forks**: 653 · **Open issues**: 795 · **Contributors**: 183
+- **Stars**: 11,470 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 782 · **Merged PRs**: 2992 · **Open PRs**: 91 · **Closed issues**: 662 · **Open issues**: 133 · **Commits**: 4592
+- **Releases**: 783 · **Merged PRs**: 2992 · **Open PRs**: 92 · **Closed issues**: 662 · **Open issues**: 133 · **Commits**: 4595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 27 | 23 | 14 | 0 | 8 | 40 |
-| last60d | 2026-10-23 | 60 | 45 | 26 | 3 | 15 | 69 |
-| 90d | 2026-09-23 | 77 | 61 | 41 | 6 | 25 | 94 |
-| last180d | 2026-06-25 | 100 | 145 | 60 | 16 | 32 | 196 |
-| 360d | 2025-12-27 | 100 | 605 | 79 | 37 | 46 | 486 |
-| last720d | 2025-01-01 | 100 | 1438 | 84 | 118 | 68 | 1115 |
+| 30d | 2026-11-23 | 28 | 21 | 15 | 0 | 7 | 43 |
+| last60d | 2026-10-24 | 60 | 45 | 27 | 3 | 15 | 72 |
+| 90d | 2026-09-24 | 77 | 61 | 42 | 6 | 25 | 97 |
+| last180d | 2026-06-26 | 100 | 142 | 61 | 14 | 32 | 199 |
+| 360d | 2025-12-28 | 100 | 605 | 80 | 37 | 46 | 489 |
+| last720d | 2025-01-02 | 100 | 1430 | 85 | 118 | 68 | 1118 |
 
 ## Release assets
 
@@ -119,4 +119,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:01:06Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:43Z._
