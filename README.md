@@ -24,16 +24,6 @@ Total: **163,689** lines of code across **1045** files in the top 5 languages.
 | Pan | 811 | 0 | 38 | 9 |
 | Sh | 656 | 91 | 155 | 14 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/loft-sh/vcluster>
@@ -42,28 +32,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.37.10-rc.1` (2026-12-16)
+- **Latest**: `v0.37.10-rc.2` (2026-12-16)
 - **Last commit**: 2026-12-22
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 11,470 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 183
+- **Stars**: 11,471 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 783 · **Merged PRs**: 2992 · **Open PRs**: 92 · **Closed issues**: 662 · **Open issues**: 133 · **Commits**: 4595
+- **Releases**: 784 · **Merged PRs**: 2992 · **Open PRs**: 91 · **Closed issues**: 662 · **Open issues**: 133 · **Commits**: 4595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 28 | 21 | 15 | 0 | 7 | 43 |
-| last60d | 2026-10-24 | 60 | 45 | 27 | 3 | 15 | 72 |
-| 90d | 2026-09-24 | 77 | 61 | 42 | 6 | 25 | 97 |
-| last180d | 2026-06-26 | 100 | 142 | 61 | 14 | 32 | 199 |
-| 360d | 2025-12-28 | 100 | 605 | 80 | 37 | 46 | 489 |
-| last720d | 2025-01-02 | 100 | 1430 | 85 | 118 | 68 | 1118 |
+| 30d | 2026-11-24 | 29 | 21 | 13 | 0 | 7 | 43 |
+| last60d | 2026-10-25 | 61 | 45 | 26 | 3 | 15 | 72 |
+| 90d | 2026-09-25 | 78 | 61 | 41 | 6 | 25 | 97 |
+| last180d | 2026-06-27 | 100 | 142 | 60 | 14 | 32 | 199 |
+| 360d | 2025-12-29 | 100 | 603 | 79 | 37 | 46 | 489 |
+| last720d | 2025-01-03 | 100 | 1426 | 84 | 118 | 68 | 1114 |
 
 ## Release assets
 
@@ -119,4 +109,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:43Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:28:59Z._
