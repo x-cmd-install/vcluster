@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3600,
       "digest": "sha256:2e69e98ab84d998bf086d7892edde5a176b3b461180bc42593ab1f0eb4ad099c",
-      "download_count": 852,
+      "download_count": 981,
       "created_at": "2026-12-16T18:25:52Z",
       "updated_at": "2026-12-16T18:25:53Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10157,
       "digest": "sha256:fa76f0aced1c0d854b434e2e4b7b3ab5f17b01345240bed3be60a91e220fbe5e",
-      "download_count": 114,
+      "download_count": 162,
       "created_at": "2026-12-16T18:25:52Z",
       "updated_at": "2026-12-16T18:25:53Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/checksums.txt.sigstore.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 214,
       "digest": "sha256:67b429c47ab5f32f9b91b727c37ce384a3339f35e42db1cd3f17211abc9a5c28",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-16T18:25:51Z",
       "updated_at": "2026-12-16T18:25:52Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/images-optional.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 224,
       "digest": "sha256:5cd1f5df45458d782262a089087e42f56d172dcd66a08c304b5d4ecd4ad6a52a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T18:25:33Z",
       "updated_at": "2026-12-16T18:25:33Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/images-private-nodes-optional.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 188,
       "digest": "sha256:6c6ee205a33e1eb6fff9d2679c1f33b84b8f8b2c77bb7c6fd1aed13ca0987efd",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-16T18:25:32Z",
       "updated_at": "2026-12-16T18:25:32Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/images-private-nodes.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:8393a4e798e3dc058f8b5b194074d790c30bb8cb21fc2f03be3310cb867e586b",
-      "download_count": 394,
+      "download_count": 472,
       "created_at": "2026-12-16T18:25:51Z",
       "updated_at": "2026-12-16T18:25:51Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/images.txt"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 16154,
       "digest": "sha256:2d0a854fd468641549eac88d2efbfbb8219b40bf2e6f91dceed5067ce0578fa8",
-      "download_count": 1963,
+      "download_count": 3103,
       "created_at": "2026-12-16T18:25:28Z",
       "updated_at": "2026-12-16T18:25:28Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/install-standalone.sh"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 117416098,
       "digest": "sha256:7a463e4b0fd7c23270b4a37a1e8f9f7a9dc0afbce7ce96a767052a04b76f6ab0",
-      "download_count": 84,
+      "download_count": 99,
       "created_at": "2026-12-16T18:25:34Z",
       "updated_at": "2026-12-16T18:25:39Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/syncer-linux-amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 386463,
       "digest": "sha256:f07ad9445b75eb078b5f4136d4250832d1862c8fd95017f86ccf83bc4944daf2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-16T18:25:47Z",
       "updated_at": "2026-12-16T18:25:48Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/syncer-linux-amd64.sbom"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 109248674,
       "digest": "sha256:dcbb2366fc96593c630eef91f0640163e001a23126d7e28b8afbd99338fcdf30",
-      "download_count": 80,
+      "download_count": 96,
       "created_at": "2026-12-16T18:25:37Z",
       "updated_at": "2026-12-16T18:25:43Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/syncer-linux-arm64"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 106023696,
       "digest": "sha256:06d25875465330ba2245c215b042e81b70f3a88a4e4e6e305d9d96da57fd2379",
-      "download_count": 131,
+      "download_count": 150,
       "created_at": "2026-12-16T18:25:37Z",
       "updated_at": "2026-12-16T18:26:01Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-darwin-amd64"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 99425042,
       "digest": "sha256:848931786b82403a386d3cd7906c70af4e13b081ec8b61270dd57fa86619b556",
-      "download_count": 337,
+      "download_count": 379,
       "created_at": "2026-12-16T18:25:38Z",
       "updated_at": "2026-12-16T18:25:47Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-darwin-arm64"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 125,
       "digest": "sha256:abbe74b6f9398307f6b75a2340ddb707a4abc0e6991e33ea2bd2cadc4e791d6e",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-16T18:25:51Z",
       "updated_at": "2026-12-16T18:25:51Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-images-k8s-1.35.txt"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 103686306,
       "digest": "sha256:11d99017c97bf84afa276c36a6ae7c74a11ee94c93ba2f40993248a24bf50ac3",
-      "download_count": 5817,
+      "download_count": 7039,
       "created_at": "2026-12-16T18:25:39Z",
       "updated_at": "2026-12-16T18:25:44Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-amd64"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 169414818,
       "digest": "sha256:d6a26b2e55df33d3865e47e4585160e5919b830483f111b92b2975a6bd2baf2f",
-      "download_count": 1425,
+      "download_count": 1691,
       "created_at": "2026-12-16T18:25:28Z",
       "updated_at": "2026-12-16T18:25:37Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-amd64-standalone"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 96403618,
       "digest": "sha256:44a4b6cd7f90cfa61d0c51f5b062b17b63da3064950cef8ec26e6983786be69e",
-      "download_count": 681,
+      "download_count": 824,
       "created_at": "2026-12-16T18:25:43Z",
       "updated_at": "2026-12-16T18:25:48Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-arm64"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 157745314,
       "digest": "sha256:9f352496f1b9242b17125c87d075cfa4f63e75efc15edd4e8a49dd1d5795a475",
-      "download_count": 32,
+      "download_count": 42,
       "created_at": "2026-12-16T18:25:28Z",
       "updated_at": "2026-12-16T18:25:37Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-arm64-standalone"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 106054144,
       "digest": "sha256:49e32f4816cdcbfbf66de026368b36cc7179ae958ee1dcf9d6036403b5fed99a",
-      "download_count": 347,
+      "download_count": 397,
       "created_at": "2026-12-16T18:25:45Z",
       "updated_at": "2026-12-16T18:25:50Z",
       "browser_download_url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe"
