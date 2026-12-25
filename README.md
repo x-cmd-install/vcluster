@@ -24,6 +24,16 @@ Total: **163,689** lines of code across **1045** files in the top 5 languages.
 | Pan | 811 | 0 | 38 | 9 |
 | Sh | 656 | 91 | 155 | 14 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.2 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/loft-sh/vcluster>
@@ -38,7 +48,7 @@ Total: **163,689** lines of code across **1045** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,471 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 182
+- **Stars**: 11,474 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 182
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **163,689** lines of code across **1045** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 29 | 21 | 13 | 0 | 7 | 43 |
-| last60d | 2026-10-25 | 61 | 45 | 26 | 3 | 15 | 72 |
-| 90d | 2026-09-25 | 78 | 61 | 41 | 6 | 25 | 97 |
-| last180d | 2026-06-27 | 100 | 142 | 60 | 14 | 32 | 199 |
-| 360d | 2025-12-29 | 100 | 603 | 79 | 37 | 46 | 489 |
-| last720d | 2025-01-03 | 100 | 1426 | 84 | 118 | 68 | 1114 |
+| 30d | 2026-11-25 | 29 | 21 | 13 | 0 | 6 | 43 |
+| last60d | 2026-10-26 | 61 | 45 | 25 | 2 | 15 | 72 |
+| 90d | 2026-09-26 | 77 | 61 | 41 | 6 | 25 | 97 |
+| last180d | 2026-06-28 | 100 | 142 | 60 | 14 | 32 | 199 |
+| 360d | 2025-12-30 | 100 | 603 | 79 | 37 | 46 | 489 |
+| last720d | 2025-01-04 | 100 | 1426 | 84 | 118 | 68 | 1113 |
 
 ## Release assets
 
@@ -100,6 +110,15 @@ Total: **163,689** lines of code across **1045** files in the top 5 languages.
 | [vcluster-windows-amd64.exe](https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe) | 101.1 MiB | `native/win/x64` |
 | [vcluster-windows-amd64.exe.sbom](https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe.sbom) | 380.2 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/vcluster). **2** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.38.1` | ✅ latest |
+| Nix unstable | `0.38.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vcluster` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +128,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:28:59Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:34:56Z._
