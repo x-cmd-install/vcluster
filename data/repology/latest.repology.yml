@@ -4,7 +4,7 @@
   visiblename: vcluster
   version: 0.38.0
   origversion: 0.38.0-1
-  status: newest
+  status: outdated
   summary: Create fully functional virtual Kubernetes clusters
   maintainers:
     - vianney@aur
@@ -16,7 +16,7 @@
   visiblename: vcluster-bin
   version: 0.38.0
   origversion: 0.38.0-1
-  status: newest
+  status: outdated
   summary: Create fully functional virtual Kubernetes clusters
   maintainers:
     - duologic@aur
@@ -38,7 +38,7 @@
 - repo: homebrew
   srcname: vcluster
   visiblename: vcluster
-  version: 0.38.0
+  version: 0.38.1
   origversion: null
   status: newest
   summary: Creates fully functional virtual k8s cluster inside host k8s cluster's namespace
@@ -129,7 +129,7 @@
   visiblename: vcluster
   version: 0.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Create fully functional virtual Kubernetes clusters
   maintainers:
     - github@une-pause-cafe.fr
@@ -140,8 +140,45 @@
   subrepo: main
   binname: vcluster
   visiblename: vcluster
-  version: 0.38.0
+  version: 0.38.1
   origversion: null
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: vcluster
+  binname: vcluster
+  visiblename: vcluster
+  version: 0.38.0
+  origversion: 0.38.0-1
+  status: outdated
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - vianney@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: vcluster-bin
+  binname: vcluster-bin
+  visiblename: vcluster-bin
+  version: 0.38.0
+  origversion: 0.38.0-1
+  status: outdated
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - duologic@aur
+    - vianney@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: vcluster-git
+  binname: vcluster-git
+  visiblename: vcluster-git
+  version: 0.16.1.r4.ga45458f2
+  origversion: 0.16.1.r4.ga45458f2-2
+  status: rolling
+  summary: Create fully functional virtual Kubernetes clusters
+  maintainers:
+    - vianney@aur
+  licenses:
+    - Apache
