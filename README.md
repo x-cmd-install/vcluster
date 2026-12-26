@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,474 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 182
+- **Stars**: 11,475 · **Forks**: 655 · **Open issues**: 795 · **Contributors**: 182
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 29 | 21 | 13 | 0 | 6 | 43 |
-| last60d | 2026-10-26 | 61 | 45 | 25 | 2 | 15 | 72 |
-| 90d | 2026-09-26 | 77 | 61 | 41 | 6 | 25 | 97 |
-| last180d | 2026-06-28 | 100 | 142 | 60 | 14 | 32 | 199 |
-| 360d | 2025-12-30 | 100 | 603 | 79 | 37 | 46 | 489 |
-| last720d | 2025-01-04 | 100 | 1426 | 84 | 118 | 68 | 1113 |
+| 30d | 2026-11-26 | 29 | 21 | 13 | 0 | 6 | 43 |
+| last60d | 2026-10-27 | 61 | 45 | 24 | 2 | 14 | 72 |
+| 90d | 2026-09-27 | 77 | 61 | 41 | 6 | 25 | 97 |
+| last180d | 2026-06-29 | 100 | 140 | 60 | 14 | 32 | 199 |
+| 360d | 2025-12-31 | 100 | 603 | 79 | 37 | 46 | 489 |
+| last720d | 2025-01-05 | 100 | 1426 | 84 | 118 | 68 | 1113 |
 
 ## Release assets
 
@@ -110,15 +110,6 @@ Lowest-scoring checks:
 | [vcluster-windows-amd64.exe](https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe) | 101.1 MiB | `native/win/x64` |
 | [vcluster-windows-amd64.exe.sbom](https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe.sbom) | 380.2 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/vcluster). **2** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.38.1` | ✅ latest |
-| Nix unstable | `0.38.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vcluster` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -128,4 +119,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:34:56Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:24:53Z._
