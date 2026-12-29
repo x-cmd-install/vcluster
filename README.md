@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,480 · **Forks**: 656 · **Open issues**: 799 · **Contributors**: 182
+- **Stars**: 11,484 · **Forks**: 659 · **Open issues**: 799 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 784 · **Merged PRs**: 2992 · **Open PRs**: 93 · **Closed issues**: 662 · **Open issues**: 137 · **Commits**: 4595
+- **Releases**: 784 · **Merged PRs**: 2992 · **Open PRs**: 96 · **Closed issues**: 662 · **Open issues**: 137 · **Commits**: 4595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 29 | 21 | 13 | 0 | 8 | 28 |
-| last60d | 2026-10-29 | 48 | 35 | 25 | 2 | 16 | 65 |
-| 90d | 2026-09-29 | 76 | 58 | 42 | 6 | 29 | 94 |
-| last180d | 2026-07-01 | 100 | 137 | 62 | 14 | 36 | 194 |
-| 360d | 2026-01-02 | 100 | 601 | 81 | 37 | 50 | 484 |
-| last720d | 2025-01-07 | 100 | 1423 | 86 | 116 | 72 | 1113 |
+| 30d | 2026-11-29 | 29 | 21 | 16 | 0 | 8 | 0 |
+| last60d | 2026-10-30 | 42 | 35 | 27 | 2 | 15 | 0 |
+| 90d | 2026-09-30 | 76 | 58 | 43 | 6 | 29 | 0 |
+| last180d | 2026-07-02 | 100 | 130 | 65 | 14 | 36 | 0 |
+| 360d | 2026-01-03 | 100 | 601 | 84 | 37 | 50 | 0 |
+| last720d | 2025-01-08 | 100 | 1420 | 89 | 115 | 72 | 1111 |
 
 ## Release assets
 
@@ -119,4 +119,4 @@ Install metadata for vcluster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:02:58Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:04:45Z._
